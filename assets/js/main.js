@@ -98,17 +98,27 @@
    * Skills animation
    */
   let skilsContent = select('.skills-content');
-  if (skilsContent && typeof Waypoint !== 'undefined') {
-    new Waypoint({
-      element: skilsContent,
-      offset: '80%',
-      handler: function (direction) {
-        let progress = select('.progress .progress-bar', true);
-        progress.forEach((el) => {
-          el.style.width = el.getAttribute('aria-valuenow') + '%'
-        });
-      }
-    })
+  if (skilsContent) {
+    let progress = select('.skills-content progress', true);
+    let targets = progress.map((el) => el.getAttribute('value'));
+    progress.forEach((el) => {
+      el.value = 0;
+    });
+    if ('IntersectionObserver' in window) {
+      let observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          progress.forEach((el, index) => {
+            el.value = targets[index];
+          });
+          observer.disconnect();
+        }
+      }, { threshold: 0.2 });
+      observer.observe(skilsContent);
+    } else {
+      progress.forEach((el, index) => {
+        el.value = targets[index];
+      });
+    }
   }
 
   /**

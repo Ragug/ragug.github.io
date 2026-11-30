@@ -511,10 +511,27 @@ section {
 }
 
 .skills .progress-bar {
-  width: 1px;
+  display: block;
+  width: 100%;
   height: 10px;
-  transition: 0.9s;
+  appearance: none;
+  border: 0 solid;
+  background: transparent;
+  transition: none;
+}
+
+.skills .progress-bar::-webkit-progress-bar {
+  background: #f3f3f3;
+}
+
+.skills .progress-bar::-webkit-progress-value {
   background-color: #34b7a7;
+  transition: inline-size 0.9s ease;
+}
+
+.skills .progress-bar::-moz-progress-bar {
+  background-color: #34b7a7;
+  transition: inline-size 0.9s ease;
 }
 
 /*--------------------------------------------------------------
