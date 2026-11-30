@@ -825,3 +825,20 @@ section {
   font-size: 14px;
   text-align: center;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal--zoom {
+    transform: scale(0.6);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}

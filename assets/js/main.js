@@ -124,15 +124,17 @@
   /**
    * Animation on scroll
    */
-  if (typeof AOS !== 'undefined') {
-    window.addEventListener('load', () => {
-      AOS.init({
-        duration: 1000,
-        easing: "ease-in-out",
-        once: true,
-        mirror: false
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches &&
+      'IntersectionObserver' in window) {
+    let observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
       });
-    });
+    }, { threshold: 0.15 });
+    select('.reveal', true).forEach((el) => observer.observe(el));
   }
 
   /**
