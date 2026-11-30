@@ -315,7 +315,7 @@
           })
           .slice(0, MAX_ROWS);
 
-        tbodyEl.innerHTML = "";
+        tbodyEl.replaceChildren();
 
         rows.forEach(function (item) {
           var geo = item.geolocation || {};

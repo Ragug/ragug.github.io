@@ -639,7 +639,7 @@
             // ---------------------------------------------------------------
 
             function displayArticles(posts, searchQuery) {
-                articlesRow.innerHTML = "";
+                articlesRow.replaceChildren();
 
                 if (!posts.length) {
                     const empty = document.createElement("div");

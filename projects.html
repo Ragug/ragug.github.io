@@ -484,7 +484,7 @@
       els.count.textContent = sorted.length + " of " + allProjects.length + " project" + (allProjects.length === 1 ? "" : "s");
 
       if (sorted.length === 0) {
-        els.log.innerHTML = "";
+        els.log.replaceChildren();
         els.emptyQuery.textContent = query;
         els.empty.hidden = false;
         return;
