@@ -447,7 +447,7 @@
     function sortProjects(list, sortKey) {
       var field = sortKey.indexOf("end") === 0 ? "_end" : "_start";
       var dir = sortKey.indexOf("desc") !== -1 ? -1 : 1;
-      return list.slice().sort(function (a, b) {
+      return list.toSorted(function (a, b) {
         var av = a[field] ? a[field].getTime() : 0;
         var bv = b[field] ? b[field].getTime() : 0;
         return (av - bv) * dir;
