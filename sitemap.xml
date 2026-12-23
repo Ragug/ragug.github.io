@@ -48,4 +48,28 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://www.ragug.com/experience.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ragug.com/case-studies.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ragug.com/open-source.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ragug.com/case-study-write-latency.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ragug.com/case-study-kafka-timescaledb.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ragug.com/case-study-browser-platform.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
 </urlset>

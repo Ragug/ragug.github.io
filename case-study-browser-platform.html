@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Running 300+ concurrent browsers | Ragu G</title>
+  <meta name="description" content="Running 300+ concurrent browsers: A distributed data extraction platform.">
+  <meta name="author" content="Ragu G">
+  <meta name="theme-color" content="#34b7a7">
+  <link rel="canonical" href="https://www.ragug.com/case-study-browser-platform.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ragu G">
+  <meta property="og:title" content="Running 300+ concurrent browsers | Ragu G">
+  <meta property="og:description" content="Running 300+ concurrent browsers: A distributed data extraction platform.">
+  <meta property="og:url" content="https://www.ragug.com/case-study-browser-platform.html">
+  <meta property="og:image" content="https://www.ragug.com/assets/img/aboutpic.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Running 300+ concurrent browsers | Ragu G", "url": "https://www.ragug.com/case-study-browser-platform.html", "description": "Running 300+ concurrent browsers: A distributed data extraction platform."}</script>
+  <link href="assets/img/logo.png" rel="icon">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X0WLPZ5VQY"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X0WLPZ5VQY');</script>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Raleway:400,600,700&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main">
+    <div class="container page">
+<article class="prose"><p><a href="case-studies.html">← All case studies</a></p><h1>Running 300+ concurrent browsers</h1><p class="stack">Relu Consultancy, as technical lead · Django · Selenium Grid · Docker · Kubernetes · PostgreSQL</p><div class="stats"><div><strong>300+</strong><span>concurrent browsers</span></div></div><h2>The problem</h2>
+<p>Collect e-commerce data across several regional marketplaces, with many browser sessions running at once.</p>
+<h2>Architecture</h2>
+<ul><li>A Django REST service handles clients, separately from the service that runs browsers.</li><li>A Selenium Grid hub and nodes manage browser sessions.</li><li>Webhook workers notify clients when a job completes.</li><li>Response payloads are compressed and stored in PostgreSQL.</li></ul>
+<h2>Key decisions</h2>
+<ul><li>Moved from Node.js and Puppeteer to Python and Selenium Grid, to scale further and cope with anti-bot measures.</li><li>Read structured JSON from network responses instead of parsing rendered pages.</li><li>Built browser proxy extensions to route requests by region.</li></ul>
+<h2>Result</h2>
+<p>The platform scaled to a Kubernetes-orchestrated grid running more than 300 concurrent browsers.</p>
+</article><div class="cta"><a href="contact.html" class="btn-hire">Get in touch</a></div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

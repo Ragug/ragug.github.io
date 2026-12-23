@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cutting write API latency from 1300ms to 195ms | Ragu G</title>
+  <meta name="description" content="Cutting write API latency from 1300ms to 195ms: A preventive-maintenance platform with 5k active users.">
+  <meta name="author" content="Ragu G">
+  <meta name="theme-color" content="#34b7a7">
+  <link rel="canonical" href="https://www.ragug.com/case-study-write-latency.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ragu G">
+  <meta property="og:title" content="Cutting write API latency from 1300ms to 195ms | Ragu G">
+  <meta property="og:description" content="Cutting write API latency from 1300ms to 195ms: A preventive-maintenance platform with 5k active users.">
+  <meta property="og:url" content="https://www.ragug.com/case-study-write-latency.html">
+  <meta property="og:image" content="https://www.ragug.com/assets/img/aboutpic.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cutting write API latency from 1300ms to 195ms | Ragu G", "url": "https://www.ragug.com/case-study-write-latency.html", "description": "Cutting write API latency from 1300ms to 195ms: A preventive-maintenance platform with 5k active users."}</script>
+  <link href="assets/img/logo.png" rel="icon">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X0WLPZ5VQY"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-X0WLPZ5VQY');</script>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700|Raleway:400,600,700&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main">
+    <div class="container page">
+<article class="prose"><p><a href="case-studies.html">← All case studies</a></p><h1>Cutting write API latency from 1300ms to 195ms</h1><p class="stack">SMTlabs (Vodafone Idea) · FastAPI · PostgreSQL · Redis · CQRS</p><div class="stats"><div><strong>1300 → 195ms</strong><span>write API latency</span></div><div><strong>500 → 50ms</strong><span>list query</span></div><div><strong>200+ RPS</strong><span>at 5ms P95</span></div></div><h2>The system</h2>
+<p>A mobile-first preventive-maintenance platform used by 5k active users, serving 200+ requests per second.</p>
+<h2>The problem</h2>
+<p>A write API took 1300ms and a list query took 500ms.</p>
+<h2>What I changed</h2>
+<ul><li>Reduced database round trips on the write path.</li><li>Moved slow I/O out of the request path.</li><li>Applied CQRS and event-driven workflows, with outbox-style consistency.</li><li>Added cache-aside with stampede protection, distributed locks and idempotent APIs.</li></ul>
+<h2>Result</h2>
+<p>Write latency fell by 85%, from 1300ms to 195ms. The list query fell by 90%, from 500ms to 50ms.</p>
+<h2>Full write-up</h2>
+<p><a href="https://ragug.medium.com/how-i-cut-write-api-latency-by-85-1300ms-to-195ms-bcb3239cba5a">How I Cut Write API Latency by 85%</a></p>
+</article><div class="cta"><a href="contact.html" class="btn-hire">Get in touch</a></div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

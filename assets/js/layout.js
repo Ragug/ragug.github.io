@@ -21,19 +21,15 @@
   var PAGES = [
     { href: "index.html", label: "Home" },
     { href: "about.html", label: "About" },
-    { href: "blog.html", label: "Blogs" },
-    { href: "projects.html", label: "Projects" },
-    { href: "products.html", label: "Products" },
-    { href: "services.html", label: "Services" },
-    { href: "tools.html", label: "Tools" },
+    { href: "experience.html", label: "Experience" },
+    { href: "case-studies.html", label: "Case studies" },
+    { href: "open-source.html", label: "Open source" },
+    { href: "blog.html", label: "Writing" },
     { href: "contact.html", label: "Contact" }
   ];
 
   var SOCIAL = [
     { href: "mailto:ragu19062002@gmail.com", icon: "bi-envelope-at", label: "Email" },
-    { href: "http://api.whatsapp.com/send?phone=+917598226670&text=Hi Ragu", icon: "bi-whatsapp", label: "WhatsApp", newTab: true },
-    { href: "tg://resolve?domain=ragu2k", icon: "bi-telegram", label: "Telegram" },
-    { href: "https://www.instagram.com/_ragug_/", icon: "bi-instagram", label: "Instagram", newTab: true },
     { href: "https://www.linkedin.com/in/ragug/", icon: "bi-linkedin", label: "LinkedIn", newTab: true },
     { href: "https://github.com/Ragug/", icon: "bi-github", label: "GitHub", newTab: true }
   ];
@@ -47,6 +43,7 @@
   /** Works out the current file name so the matching nav link gets .active — no more hardcoding it per page. */
   function currentPage() {
     var path = location.pathname.split("/").pop();
+    if (path.indexOf("case-study-") === 0) return "case-studies.html";
     return path && path !== "" ? path : "index.html";
   }
 

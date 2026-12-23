@@ -482,59 +482,6 @@ section {
 }
 
 /*--------------------------------------------------------------
-# Skills
---------------------------------------------------------------*/
-.skills .progress {
-  height: 60px;
-  display: block;
-  background: none;
-  border-radius: 0;
-}
-
-.skills .progress .skill {
-  padding: 10px 0;
-  margin: 0 0 6px 0;
-  text-transform: uppercase;
-  display: block;
-  font-weight: 600;
-  font-family: "Poppins", sans-serif;
-  color: #222222;
-}
-
-.skills .progress .skill .val {
-  float: right;
-  font-style: normal;
-}
-
-.skills .progress-bar-wrap {
-  background: #f3f3f3;
-}
-
-.skills .progress-bar {
-  display: block;
-  width: 100%;
-  height: 10px;
-  appearance: none;
-  border: 0 solid;
-  background: transparent;
-  transition: none;
-}
-
-.skills .progress-bar::-webkit-progress-bar {
-  background: #f3f3f3;
-}
-
-.skills .progress-bar::-webkit-progress-value {
-  background-color: #34b7a7;
-  transition: inline-size 0.9s ease;
-}
-
-.skills .progress-bar::-moz-progress-bar {
-  background-color: #34b7a7;
-  transition: inline-size 0.9s ease;
-}
-
-/*--------------------------------------------------------------
 # Facts
 --------------------------------------------------------------*/
 .facts .counters span {
@@ -842,3 +789,28 @@ section {
     transform: none;
   }
 }
+.skill-group h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+/*--------------------------------------------------------------
+# Portfolio pages
+--------------------------------------------------------------*/
+.page { padding-top: 60px; padding-bottom: 60px; }
+.section-title h1 { font-size: 32px; font-weight: 700; }
+.prose { max-width: 760px; margin: 0 auto; line-height: 1.7; }
+.prose h2, .start-here h2 { font-size: 22px; font-weight: 700; margin: 32px 0 12px; }
+.job { border-top: 1px solid #e9e8e6; padding: 0 0 12px; }
+.stack { color: #6f6f6f; font-size: 14px; }
+.prose dt { margin-top: 10px; }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 24px 0; }
+.stats div { flex: 1 1 160px; text-align: center; padding: 16px; background: #effbf9; border-radius: 8px; }
+.stats strong { display: block; font-size: 26px; color: #1f7a6f; }
+.stats span { font-size: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 24px 0; }
+.card-link { display: flex; flex-direction: column; padding: 24px; border-radius: 10px; color: #444; box-shadow: 0 0 25px rgba(0,0,0,.08); transition: transform .2s; }
+.card-link:hover, .card-link:focus { color: #444; transform: translateY(-4px); }
+.card-link h3 { font-size: 20px; font-weight: 700; color: #222; }
+.card-link .metric { font-weight: 600; }
+.card-link span { margin-top: auto; color: #1f7a6f; font-weight: 600; }
+.cta { text-align: center; margin-top: 40px; }
+.cta .btn-hire { margin-bottom: 8px; }
+.contact .info .link { margin-top: 40px; }
+.contact .info .link p { overflow-wrap: anywhere; }
